@@ -1,4 +1,4 @@
-# 🧠 Design Pattern RPG
+# 🧠 Design Pattern Dungeon
 
 Learn design patterns by escaping programming puzzles.
 
@@ -12,4 +12,4 @@ Supported Patterns:
 100+ puzzles generated automatically.
 
 Play Here:
-https://12shankar12ravi.github.io/design-pattern-rpg/
+https://12shankar12ravi.github.io/design-pattern-dungeon/
